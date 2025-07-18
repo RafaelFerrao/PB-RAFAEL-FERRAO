@@ -2,8 +2,8 @@
 
 Olá! Seja bem-vindo(a) ao meu repositório. Este espaço é dedicado à organização e entrega de todos os exercícios e projetos desenvolvidos ao longo do programa de bolsas da Compass UOL.
 
-![badge1](https://img.shields.io/badge/Estagiário-Compass_UOL_Scholarship-yellow)
-![badge2](https://img.shields.io/badge/Trilha-AWS_Data_Engineering-yellow)
+![badge-programa](https://img.shields.io/badge/Estagiário-Compass_UOL_Scholarship-yellow)
+![badge-trilha](https://img.shields.io/badge/Trilha-AWS_Data_Engineering-yellow)
 
 ## Sprints
 
@@ -15,17 +15,12 @@ Nesta seção, você encontrará os links para os diretórios de cada Sprint, co
 
 # Sobre Mim
 
-<div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+<img src="Assets/profile_github_photo.png" width="250"/>
 
-<img src="https://avatars.githubusercontent.com/u/103190545?v=4" width="250" style="border-radius: 50%;"/>
+Olá mundo. Meu nome é **Rafael Ferrão**, sou de Camaquã, mas atualmente resido em Pelotas. Durante muito tempo, mexer em computadores foi apenas um hobbie para mim. Hoje sou técnico em informática e estudante de ciência da computação. Amo conhecer novas tecnologias e resolver problemas através de código. Ao longo da minha trajetória, já mexi com muitas tecnologias diferentes, como computação gráfica com WebGL, algoritmos genéticos em Python, transpilador com javacc, elixir, OpenMP, MPI, jogos em C...
 
-<p>
-Olá mundo. Meu nome é <strong>Rafael Ferrão</strong>, sou de Camaquã, mas atualmente resido em Pelotas. Durante muito tempo, mexer em computadores foi apenas um hobbie para mim. Hoje sou técnico em informática e estudante de ciência da computação. Amo conhecer novas tecnologias e resolver problemas através de código. Ao longo da minha trajetória, já mexi com muitas tecnologias diferentes, como computação gráfica com WebGL, algoritmos genéticos em Python, transpilador com javacc, elixir, OpenMP, MPI, jogos em C...
-<br><br>
 Atualmente, estou focado em aprimorar minhas habilidades e ganhar experiência prática na área de engenharia de dados. Tenho muita facilidade para aprender tecnologias novas e desde meu início no estudo de dados já mexi com airflow, dbt, mongodb, SQL, docker, python (pandas, matplotlib, scikit-learn, numpy), entre outros.
-</p>
 
-</div>
 
 - **Cidade:** Pelotas, RS.  
 - **Formação:**
@@ -52,17 +47,17 @@ Aqui estão alguns projetos que fiz por curiosidade, ou que desenvolvi ao longo 
 Neste projeto, utilizei o javacc para construir um transpilador capaz de traduzir um código Karloff para Python.
 
 
-<figure style="width: 50%; margin: 0; text-align: center;">
-    <img src="Assets/karloff.png" alt="Imagem 1" style="width: 100%; display: block;">
+<figure width="250">
+    <img src="Assets/karloff.png">
     <figcaption>
       Código de fibonacci em Karloff
     </figcaption>
 </figure>
 
-<br>
 
-<figure style="width: 50%; margin: 0; text-align: center;">
-    <img src="Assets/fib_python.png" alt="Imagem 2" style="width: 100%; display: block;">
+
+<figure width="250">
+    <img src="Assets/fib_python.png">
     <figcaption>
       Código transpilado para Python
     </figcaption>
