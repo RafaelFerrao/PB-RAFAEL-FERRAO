@@ -1,0 +1,7 @@
+CodLivro 
+Titulo
+CodAutor
+NomeAutor
+Valor
+CodEditora
+NomeEditora
