@@ -17,7 +17,9 @@ Nesta seção, você encontrará os links para os diretórios de cada Sprint, co
 
 <img src="Assets/profile_github_photo.png" width="250"/>
 
-Olá mundo :wave:. Meu nome é **Rafael Ferrão**, sou de Camaquã, mas atualmente resido em Pelotas. Durante muito tempo, mexer em computadores foi um hobbie para mim, hoje sou técnico em informática e estudante de ciência da computação. Amo conhecer novas tecnologias e resolver problemas através de código. Ao longo da minha trajetória, já mexi com muitas tecnologias diferentes, como computação gráfica com WebGL, algoritmos genéticos em Python, transpilador com javacc, elixir, OpenMP, MPI, jogos em C...
+Olá mundo :wave:. 
+
+Meu nome é **Rafael Ferrão**, sou de Camaquã, mas atualmente resido em Pelotas. Durante muito tempo, mexer em computadores foi um hobbie para mim, hoje sou técnico em informática e estudante de ciência da computação. Amo conhecer novas tecnologias e resolver problemas através de código. Ao longo da minha trajetória, já mexi com muitas tecnologias diferentes, como computação gráfica com WebGL, algoritmos genéticos em Python, transpilador com javacc, elixir, OpenMP, MPI, jogos em C...
 
 Antes mesmo de participar deste programa de estágio, eu já vinha me preparando para ingressar na área de engenharia de dados. Essa área me atrai porque me permite combinar meus entendimentos de estatísticas e análise de dados com minha experiência prática no uso de variadas ferramentas e tecnologias de computação (e no entendimento da Computação em si).
 
