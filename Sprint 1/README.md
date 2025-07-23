@@ -59,13 +59,14 @@ Também estou me aprofundando em tópicos que usava pouco, como:
 > **Sobre esta seção:**\
 > Aqui eu discorro acerca dos exercícios que realizei durante os cursos, apresentando as evidências e o link para os códigos desenvolvidos. A depender do exercício, haverá uma explicação mais detalhada do que foi feito.
 
-### :open_file_folder: Seção 3: Linguagem SQL - Caso de Estudo "Biblioteca"
+<details>
+<summary><h3>:open_file_folder: Seção 3: Linguagem SQL - Caso de Estudo "Biblioteca"</h3></summary>
 
 #### **Resumo**
 Os exercícios da Seção 3 focam em **queries SQL** ao banco de dados de uma biblioteca fictícia. Abaixo está o **Diagrama Entidade-Relacionamento** utilizado como base para os exercícios.
+
 <img src="Exercicios/Section_3/DER%20-%20Biblioteca.png" width="500"/>
 
-<details>
 <summary><strong>Exercícios</strong></summary>
 
 1. [ex1.sql](Exercicios/Section_3/ex1.sql)
