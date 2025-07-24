@@ -1,4 +1,3 @@
--- Ex10
 --A comissão de um vendedor é definida a partir de um percentual sobre o total de vendas (quantidade * valor unitário) por ele realizado.
 --O percentual de comissão de cada vendedor está armazenado na coluna perccomissao, tabela tbvendedor.
 
