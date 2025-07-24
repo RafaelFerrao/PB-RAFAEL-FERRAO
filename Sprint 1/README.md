@@ -392,7 +392,7 @@ Primeiro, o usuário pode informar utilizar o `--db` para informar o caminho do 
 
 Em seguida, o usuário pode informar a query a ser executada com `--sql`, e o caminho do arquivo `.sql` com a consulta a ser executada. As queries utilizadas para resolver os exercícios estão disponíveis na pasta [`Exercicios/Section_6/queries`](Exercicios/Section_6/queries).
 
-O usuário pode também informar o caminho de um arquivo `.txt` contendo os cabeçalhos das colunas com o `--cols`. Se não for especificado, o script assume que o cabeçalho será o mesmo da query.
+O usuário pode também informar o caminho de um arquivo `.txt` contendo os cabeçalhos das colunas com o `--cols`. O arquivo deve estar ordenado, de tal forma que em cada linha, há o nome do cabeçalho desejado, separados apenas pelas quebras de linhas. Se não for especificado, o script assume que o cabeçalho será o mesmo da query. 
 
 Com o `--sep` é possível informar o separador a ser utilizado no arquivo CSV. O padrão é `;`, mas pode ser alterado para `,`, `|` ou outro separador.
 
