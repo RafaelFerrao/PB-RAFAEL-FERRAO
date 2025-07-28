@@ -38,7 +38,7 @@ Os objetivos eram:
     - O arquivo baixado no `.zip` contém a tabela original `tb_locacao`. Você pode abrir este arquivo no VSCode com a extensão SQLite ou em qualquer outro editor de SQL que suporte SQLite (como o DBeaver).
 
 2.  **Criar e Popular o Modelo Relacional:**
-    - O script **[etapa-1/dump.sql](etapa-1/dump.sql)** contém as instruções `CREATE TABLE` para a estrutura final normalizada.
+    - O script **[etapa-1/dump.sql](etapa-1/dump.sql)** contém as instruções `CREATE TABLE` para obter a estrutura final normalizada.
     - O script **[etapa-1/populate_db.sql](etapa-1/populate_db.sql)** contém as instruções `INSERT INTO` para migrar os dados da tabela antiga para a nova estrutura.
 
 3.  **Criar o Modelo Dimensional:**

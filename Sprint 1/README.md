@@ -1,7 +1,7 @@
 <h1 align="center">Sprint 1 :rocket:</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Em%20Progresso-brightgreen?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Status-Concluído-brightgreen?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Conteúdo-SQL%20%7C%20Git%20%7C%20Markdown-blue?style=for-the-badge"/>
 </p>
 
