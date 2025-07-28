@@ -438,6 +438,9 @@ E, por fim, o usuário pode informar o caminho do arquivo CSV a ser gerado com `
 <br>
 <br>
 <img src="Certificados/certificado_sql.jpg" width="500"/>
+<br>
+<br>
+<img src="Certificados/certificado_pb.jpg" width="500"/>
 
 
 
