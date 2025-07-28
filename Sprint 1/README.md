@@ -9,14 +9,12 @@
 
 ## :dart: Desafio
 
-> **Sobre esta seção:** \
 > Aqui detalho, através de um README, a resolução do desafio desenvolvido na sprint.
 
 - [Desafio: Modelagem de Dados Relacional e Dimensional com Linguagem SQL](Desafio/README.md)
 
 ## :seedling: Aprendizados
 
-> **Sobre esta seção:** \
 > Aqui compartilho os **principais** conceitos e ferramentas que revisei ou aprendi durante a realização dos cursos listados na plataforma AI/R Learning.
 
 <details>
@@ -63,7 +61,6 @@ Também estou me aprofundando em tópicos que usava pouco, como:
 
 ## :brain: Exercícios
 
-> **Sobre esta seção:**\
 > Aqui eu discorro acerca dos exercícios que realizei durante os cursos, apresentando as evidências e o link para os códigos desenvolvidos. A depender do exercício, haverá uma explicação mais detalhada do que foi feito.
 
 <details>
@@ -437,9 +434,11 @@ E, por fim, o usuário pode informar o caminho do arquivo CSV a ser gerado com `
 
 ## :mortar_board: Certificados
 
-![Certificado Curso GIT](Certificados/certificado_git.jpg)
-![Certificado Curso SQL](Certificados/certificado_sql.jpg)
+<img src="Certificados/certificado_git.jpg" width="500"/>
+<br>
+<br>
+<img src="Certificados/certificado_sql.jpg" width="500"/>
 
 
 
-<p align="center"> <sub>Feito por Rafael Ferrão • Atualizado em 23/07/2025</sub> </p>
+<p align="center"> <sub>Feito por Rafael Ferrão • Atualizado em 27/07/2025</sub> </p>
