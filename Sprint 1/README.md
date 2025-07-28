@@ -7,6 +7,13 @@
 
 ---
 
+## :dart: Desafio
+
+> **Sobre esta seção:** \
+> Aqui detalho, através de um README, a resolução do desafio desenvolvido na sprint.
+
+- [Desafio: Modelagem de Dados Relacional e Dimensional com Linguagem SQL](Desafio/README.md)
+
 ## :seedling: Aprendizados
 
 > **Sobre esta seção:** \
