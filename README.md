@@ -10,6 +10,7 @@ Olá! Seja bem-vindo(a) ao meu repositório. Este espaço é dedicado à organiz
 Nesta seção, você encontrará os links para os diretórios de cada Sprint, contendo os respectivos exercícios e a entrega dos desafios. A estrutura de diretórios foi organizada para facilitar a navegação e a correção.
 
 1. [Sprint 1](/Sprint%201/README.md)
+2. [Sprint 2](/Sprint%202/README.md)
 
 <br>
 
