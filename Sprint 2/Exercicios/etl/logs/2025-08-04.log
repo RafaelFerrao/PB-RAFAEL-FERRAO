@@ -1,0 +1,4 @@
+[2025-08-04 20:33:59]: Calling open().
+[2025-08-04 20:33:59]: Calling to_list(). Kwargs: {'nums_as_float': True, 'include_headers': True}
+[2025-08-04 20:33:59]: Calling to_dict(). Kwargs: {'nums_as_float': True, 'include_headers': True}
+[2025-08-04 20:33:59]: Calling close().

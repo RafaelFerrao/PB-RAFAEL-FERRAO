@@ -1,0 +1,29 @@
+Ranking of movies with most appearances:
+1 - The movie 'The Avengers' appears 6 time(s) in the dataset.
+2 - The movie 'Catching Fire' appears 4 time(s) in the dataset.
+3 - The movie 'Harry Potter / Deathly Hallows (P2)' appears 4 time(s) in the dataset.
+4 - The movie 'Meet the Fockers' appears 3 time(s) in the dataset.
+5 - The movie 'Star Wars: The Force Awakens' appears 3 time(s) in the dataset.
+6 - The movie 'The Dark Knight' appears 3 time(s) in the dataset.
+7 - The movie 'Avengers: Age of Ultron' appears 2 time(s) in the dataset.
+8 - The movie 'Dead Man's Chest' appears 2 time(s) in the dataset.
+9 - The movie 'Night at the Museum' appears 2 time(s) in the dataset.
+10 - The movie 'Return of the King' appears 2 time(s) in the dataset.
+11 - The movie 'Shrek 2' appears 2 time(s) in the dataset.
+12 - The movie 'American Sniper' appears 1 time(s) in the dataset.
+13 - The movie 'Hotel Transylvania 2' appears 1 time(s) in the dataset.
+14 - The movie 'Independence Day' appears 1 time(s) in the dataset.
+15 - The movie 'Men in Black' appears 1 time(s) in the dataset.
+16 - The movie 'Minions' appears 1 time(s) in the dataset.
+17 - The movie 'Ocean's Eleven' appears 1 time(s) in the dataset.
+18 - The movie 'Sixth Sense' appears 1 time(s) in the dataset.
+19 - The movie 'The Dark Knight Rises' appears 1 time(s) in the dataset.
+20 - The movie 'The Grinch' appears 1 time(s) in the dataset.
+21 - The movie 'The LEGO Movie' appears 1 time(s) in the dataset.
+22 - The movie 'The Martian' appears 1 time(s) in the dataset.
+23 - The movie 'The Phantom Menace' appears 1 time(s) in the dataset.
+24 - The movie 'Titanic' appears 1 time(s) in the dataset.
+25 - The movie 'Toy Story 3' appears 1 time(s) in the dataset.
+26 - The movie 'Transformers 4' appears 1 time(s) in the dataset.
+27 - The movie 'War of the Worlds' appears 1 time(s) in the dataset.
+28 - The movie 'World War Z' appears 1 time(s) in the dataset.

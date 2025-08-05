@@ -1,0 +1,28 @@
+[2025-08-05 15:03:35]: Calling open().
+[2025-08-05 15:03:35]: Calling to_list(). Kwargs: {'nums_as_float': True, 'include_headers': True}
+[2025-08-05 15:03:35]: Calling to_dict(). Kwargs: {'nums_as_float': True, 'include_headers': True}
+[2025-08-05 15:03:35]: Calling close().
+[2025-08-05 15:03:50]: Calling open().
+[2025-08-05 15:03:50]: Calling to_list(). Kwargs: {'nums_as_float': True, 'include_headers': True}
+[2025-08-05 15:03:50]: Calling to_dict(). Kwargs: {'nums_as_float': True, 'include_headers': True}
+[2025-08-05 15:03:50]: Calling close().
+[2025-08-05 15:04:19]: Calling open().
+[2025-08-05 15:04:19]: Calling to_list(). Kwargs: {'nums_as_float': True, 'include_headers': True}
+[2025-08-05 15:04:19]: Calling to_dict(). Kwargs: {'nums_as_float': True, 'include_headers': True}
+[2025-08-05 15:04:19]: Calling close().
+[2025-08-05 15:05:16]: Calling open().
+[2025-08-05 15:05:16]: Calling to_list(). Kwargs: {'nums_as_float': True, 'include_headers': True}
+[2025-08-05 15:05:16]: Calling to_dict(). Kwargs: {'nums_as_float': True, 'include_headers': True}
+[2025-08-05 15:05:16]: Calling close().
+[2025-08-05 15:05:55]: Calling open().
+[2025-08-05 15:05:55]: Calling to_list(). Kwargs: {'nums_as_float': True, 'include_headers': True}
+[2025-08-05 15:05:55]: Calling to_dict(). Kwargs: {'nums_as_float': True, 'include_headers': True}
+[2025-08-05 15:05:55]: Calling close().
+[2025-08-05 15:06:22]: Calling open().
+[2025-08-05 15:06:22]: Calling to_list(). Kwargs: {'nums_as_float': True, 'include_headers': True}
+[2025-08-05 15:06:22]: Calling to_dict(). Kwargs: {'nums_as_float': True, 'include_headers': True}
+[2025-08-05 15:06:22]: Calling close().
+[2025-08-05 15:06:49]: Calling open().
+[2025-08-05 15:06:49]: Calling to_list(). Kwargs: {'nums_as_float': True, 'include_headers': True}
+[2025-08-05 15:06:49]: Calling to_dict(). Kwargs: {'nums_as_float': True, 'include_headers': True}
+[2025-08-05 15:06:49]: Calling close().
