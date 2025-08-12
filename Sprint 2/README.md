@@ -11,7 +11,7 @@
 
 > Aqui detalho, através de um README, a resolução do desafio desenvolvido na sprint.
 
-- [Desafio: Modelagem de Dados Relacional e Dimensional com Linguagem SQL](Desafio/README.md)
+- [Desafio: Visualização de Dados de Aplicativos da Google Play Store](Desafio/README.md)
 
 ## :seedling: Aprendizados
 
