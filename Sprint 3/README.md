@@ -340,8 +340,78 @@ Na etapa seguinte, deve-se criar um script Python para imprimir hashes (gerados 
 
 ##### Etapa 1 - Construa uma imagem a partir de um arquivo de instruções `Dockerfile` que execute o código `carguru.py`. Após a criação, execute um container a partir da imagem criada.
 
+Para isso, foi criado o seguinte `Dockerfile`:
 
-##### Etapa 2 - Criar um script Python que constantemente espara por uma string do usuário, gera uma hash da string utilizando o SHA-1, imprime a hash na tela (com o `hexdigest`). Após isso, criar uma imagem Docker chamada `mascarar-dados` que execute o script criado.
+```Dockerfile
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY . .
+
+CMD ["python3", "scripts/carguru.py"]
+```
+
+que roda uma versão leve de Python 3.11, copia o conteúdo do diretório atual para o diretório `/app` dentro do container, e executa o script `carguru.py` que está dentro da pasta `scripts`.
+
+Agora, podemos dar o build na imagem:
+
+<img src="Evidencias/build_carguru.png"/>
+
+E então, rodar o container a partir da imagem criada:
+
+<img src="Evidencias/exec_carguru.png"/>
+
+
+##### Etapa 2 - Criar um script Python que constantemente espera por uma string do usuário, gera uma hash da string utilizando o SHA-1, imprime a hash na tela (com o `hexdigest`). Após isso, criar uma imagem Docker chamada `mascarar-dados` que execute o script criado.
+
+Para isso, foi criado o script `hashify.py` dentro da pasta `scripts`:
+
+```python
+from hashlib import sha1
+
+def hashify(text: str) -> str:
+    output = sha1(text.encode('utf-8')).hexdigest()
+    return output
+
+if __name__ == "__main__":
+    print("Seja bem vindo!")
+    print("Digite 'sair' para encerrar o programa.")
+    print("Digite o texto que deseja hashear:")
+    while True:
+        user_input = input(">>> ")
+        if user_input.lower() == 'sair':
+            print("Programa encerrado.")
+            break
+        else:
+            hashed_output = hashify(user_input)
+            print(f"Texto hasheado: {hashed_output}")
+```
+
+Este script utiliza a biblioteca `hashlib` para gerar o hash SHA-1 da string fornecida pelo usuário. O programa fica em um loop, esperando por entradas do usuário, e imprime o hash correspondente até que o usuário digite "sair".
+
+Uma vez criado o script, podemos criar o `Dockerfile` para esta etapa:
+
+```Dockerfile
+FROM python:3.11-slim
+
+WORKDIR /main
+
+COPY . .
+
+CMD ["python3", "scripts/hashify.py"]
+```
+
+Este `Dockerfile` é similar ao anterior, mas agora o diretório de trabalho é `/main`, e o script que será executado é o `hashify.py`.
+
+Agora, podemos dar o build na imagem, com o nome `mascarar-dados`:
+
+<img src="Evidencias/build_mascarar-dados.png"/>
+
+Agora podemos rodar o container a partir da imagem criada. Adicionalmente, utilizei o `sha1sum` do Linux para verificar se o hash gerado pelo script está correto:
+
+<img src="Evidencias/exec_mascarar-dados.png"/>
+
 
 </details>
 
