@@ -6,7 +6,11 @@
 </p>
 
 ---
+## :dart: Desafio
 
+> Aqui detalho, através de um README, a resolução do desafio desenvolvido na sprint.
+
+- [Desafio: Dockerizando uma Aplicação de ETL e Analytics](Desafio/README.md)
 
 ## :seedling: Aprendizados
 
