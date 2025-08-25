@@ -1,0 +1,10 @@
+Q1 - Artista com maior média de faturamento bruto: Taylor Swift
+Q2 - Turnê de um ano com maior média de faturamento bruto: Renaissance World Tour
+Q3 - Top 3 turnês com shows mais lucrativo:
++------+----------------+--------------+-------------------------+
+| Rank | Valor por Show |   Artista    |          Turnê          |
++------+----------------+--------------+-------------------------+
+|  1   |     $13.9M     | Taylor Swift |      The Eras Tour      |
+|  2   |     $10.4M     |   Beyoncé    |  Renaissance World Tour |
+|  3   |     $7.6M      | Taylor Swift | Reputation Stadium Tour |
++------+----------------+--------------+-------------------------+

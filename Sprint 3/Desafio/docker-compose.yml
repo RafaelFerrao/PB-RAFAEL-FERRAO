@@ -1,0 +1,16 @@
+services:
+  etl:
+    build: ./etl/
+    container_name: etl_container
+    volumes:
+      - ./volume:/volume
+      - ./logs:/logs
+
+  job:
+    build: ./job/
+    container_name: job_container
+    depends_on:
+      - etl
+    volumes:
+      - ./volume:/volume
+      - ./logs:/logs

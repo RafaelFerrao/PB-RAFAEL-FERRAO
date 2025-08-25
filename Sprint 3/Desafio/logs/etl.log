@@ -1,0 +1,14 @@
+[ETL] 2025-08-23 21:32:32,052 - INFO - >>> Iniciando processo de ETL.
+[ETL] 2025-08-23 21:32:32,052 - INFO - Procurando arquivo CSV em '../volume/raw'
+[ETL] 2025-08-23 21:32:32,052 - INFO - Lendo o arquivo CSV de '../volume/raw/concert_tours_by_women.csv'
+[ETL] 2025-08-23 21:32:32,057 - INFO - Arquivo lido com sucesso. 20 linhas carregadas. (11911 bytes)
+[ETL] 2025-08-23 21:32:32,061 - INFO - Dados limpos e transformados com sucesso.
+[ETL] 2025-08-23 21:32:32,062 - INFO - Dados salvos em '../volume/processed/csv_limpo.csv'
+[ETL] 2025-08-23 21:32:32,062 - INFO - >>> Processo de ETL finalizado com sucesso!
+[ETL] 2025-08-23 21:33:38,920 - INFO - >>> Iniciando processo de ETL.
+[ETL] 2025-08-23 21:33:38,920 - INFO - Procurando arquivo CSV em '../volume/raw'
+[ETL] 2025-08-23 21:33:38,920 - INFO - Lendo o arquivo CSV de '../volume/raw/concert_tours_by_women.csv'
+[ETL] 2025-08-23 21:33:38,924 - INFO - Arquivo lido com sucesso. 20 linhas carregadas. (11911 bytes)
+[ETL] 2025-08-23 21:33:38,926 - INFO - Dados limpos e transformados com sucesso.
+[ETL] 2025-08-23 21:33:38,928 - INFO - Dados salvos em '../volume/processed/csv_limpo.csv'
+[ETL] 2025-08-23 21:33:38,928 - INFO - >>> Processo de ETL finalizado com sucesso!

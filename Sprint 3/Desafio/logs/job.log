@@ -1,0 +1,14 @@
+[JOB] 2025-08-23 21:32:32,333 - INFO - >>> Iniciando processo de análise.
+[JOB] 2025-08-23 21:32:32,333 - INFO - Lendo o arquivo CSV de '../volume/processed/csv_limpo.csv'
+[JOB] 2025-08-23 21:32:32,337 - INFO - Arquivo lido com sucesso. 20 linhas carregadas. (4163 bytes)
+[JOB] 2025-08-23 21:32:32,341 - INFO - Salvando relatório de respostas em '../volume/output/respostas.txt'
+[JOB] 2025-08-23 21:32:32,343 - INFO - Relatório salvo com sucesso!
+[JOB] 2025-08-23 21:32:32,344 - INFO - Salvando gráficos em '../volume/output/Q4.png' e '../volume/output/Q5.png'
+[JOB] 2025-08-23 21:32:32,937 - INFO - >>> Processo de análise concluído com sucesso.
+[JOB] 2025-08-23 21:33:39,239 - INFO - >>> Iniciando processo de análise.
+[JOB] 2025-08-23 21:33:39,240 - INFO - Lendo o arquivo CSV de '../volume/processed/csv_limpo.csv'
+[JOB] 2025-08-23 21:33:39,242 - INFO - Arquivo lido com sucesso. 20 linhas carregadas. (4163 bytes)
+[JOB] 2025-08-23 21:33:39,245 - INFO - Salvando relatório de respostas em '../volume/output/respostas.txt'
+[JOB] 2025-08-23 21:33:39,246 - INFO - Relatório salvo com sucesso!
+[JOB] 2025-08-23 21:33:39,246 - INFO - Salvando gráficos em '../volume/output/Q4.png' e '../volume/output/Q5.png'
+[JOB] 2025-08-23 21:33:39,814 - INFO - >>> Processo de análise concluído com sucesso.
