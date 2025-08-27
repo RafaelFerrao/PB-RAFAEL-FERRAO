@@ -17,7 +17,7 @@ Nesta seção, você encontrará os links para os diretórios de cada Sprint, co
 
 # Sobre Mim
 
-<img src="Assets/profile_github_photo.png" width="250"/>
+<img src="Assets/foto_github.png" width="250"/>
 
 Olá mundo :wave:. 
 
