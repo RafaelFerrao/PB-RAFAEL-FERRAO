@@ -1,0 +1,15 @@
+2025-09-10 18:26:39,795 - botocore.tokens - INFO - Loading cached SSO token for ferrao
+2025-09-10 18:26:44,510 - root - INFO - Objeto S3 carregado
+2025-09-10 18:26:44,510 - root - INFO - Colunas do DataFrame: ['NCM', 'NVES', 'DESCRICAO_NVES', 'PAIS_ORIGEM', 'DATA_INICIO', 'DATA_FIM', 'FOB_KG_MEDIA(US$)', 'FOB_KG_DP(US$)', 'VMLE_SOMA(US$)', 'PESO_LIQUIDO_SOMA(KG)', 'FRETE_MEDIA(US$)', 'FRETE_DP(US$)', 'SEGURO_MEDIA(US$)', 'SEGURO_DP(US$)']
+2025-09-10 18:26:44,512 - root - INFO - Primeiras 5 linhas:
+    NCM  NVES DESCRICAO_NVES    PAIS_ORIGEM DATA_INICIO   DATA_FIM  FOB_KG_MEDIA(US$)  FOB_KG_DP(US$)  VMLE_SOMA(US$)  PESO_LIQUIDO_SOMA(KG)  FRETE_MEDIA(US$)  FRETE_DP(US$)  SEGURO_MEDIA(US$)  SEGURO_DP(US$)
+1012100 S/NVE          S/NVE ESTADOS UNIDOS  2024-11-01 2024-11-30               43.7          32.800        134000.0                 2850.0            5770.0         2070.0                0.0             0.0
+2013000 S/NVE          S/NVE      ARGENTINA  2024-11-01 2024-11-30               12.4           1.220       3100000.0               250000.0            1570.0          789.0              106.0           143.0
+2013000 S/NVE          S/NVE       PARAGUAI  2024-11-01 2024-11-30                7.0           0.525       7110000.0              1020000.0             994.0          626.0              220.0           187.0
+2013000 S/NVE          S/NVE        URUGUAI  2024-11-01 2024-11-30               11.4           6.510       1630000.0               171000.0             944.0          118.0               91.0           197.0
+2023000 S/NVE          S/NVE      ARGENTINA  2024-11-01 2024-11-30               10.2           2.220       3620000.0               362000.0            1110.0          570.0              104.0           153.0
+2025-09-10 18:26:45,633 - root - INFO - DataFrame exportado para s3://sprint04-rafael-ferrao/queries/csv/Evolucao_Mensal_das_Exportacoes.csv
+2025-09-10 18:26:45,799 - root - INFO - DataFrame exportado para s3://sprint04-rafael-ferrao/queries/csv/Ranking_de_Paises_por_Impacto_do_Custo_Logistico_na_Importacao.csv
+2025-09-10 18:26:45,961 - root - INFO - DataFrame exportado para s3://sprint04-rafael-ferrao/queries/csv/China_vs_Estados_Unidos_Importacoes_por_Classe_de_Produto.csv
+2025-09-10 18:26:45,962 - root - INFO - DataFrames exportados com sucesso
+2025-09-10 18:26:47,157 - root - INFO - Imagens exportadas com sucesso
