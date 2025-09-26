@@ -1,0 +1,26 @@
+version: "3.9"
+
+services:
+  bucket_setup:
+    build:
+      context: ./bucket_setup
+    container_name: bucket_setup
+    env_file: ./bucket_setup/.env
+    volumes:
+      - ./bucket_setup:/scripts
+      - ~/.aws:/root/.aws:ro
+      - ./logs:/scripts/logs
+    command: python main.py
+
+  local_ingestion:
+    build:
+      context: ./local_ingestion
+    container_name: local_ingestion
+    env_file: ./local_ingestion/.env
+    volumes:
+      - ./local_ingestion:/scripts
+      - ~/.aws:/root/.aws:ro
+      - ./logs:/scripts/logs
+    depends_on:
+      - bucket_setup
+    command: python main.py

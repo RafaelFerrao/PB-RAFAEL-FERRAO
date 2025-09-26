@@ -1,0 +1,6 @@
+2025-09-24 17:26:50,766 - root - INFO - Variáveis de ambiente lidas.
+2025-09-24 17:26:50,938 - root - INFO - DataFrame carregado com sucesso. Tamanho estimado: 178.98 MB
+2025-09-24 17:26:50,964 - root - INFO - DataFrame filtrado salvo em um buffer de memória com tamanho: 13.69 MB
+2025-09-24 17:26:51,066 - botocore.tokens - INFO - Loading cached SSO token for ferrao
+2025-09-24 17:26:54,702 - root - INFO - DataFrame exportado para s3://data-lake-rafael-ferrao/Raw/Local/CSV/2025/09/24/movies.csv
+2025-09-24 17:26:54,702 - root - INFO - Execução finalizada com êxito.
