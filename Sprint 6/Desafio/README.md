@@ -33,10 +33,6 @@ Essa catalogação permite que as informações sejam consultadas diretamente no
 - **Ferramentas:** Spark. 
 - **Tecnologias de nuvem:** AWS Glue, AWS Athena, AWS S3.
 
-Perfeito 👍 Aqui está a versão revisada **mantendo exatamente os caminhos das imagens originais**, mas com o mesmo refinamento de texto profissional e fluidez:
-
----
-
 # Resolução
 
 ## Criação da Role no IAM
