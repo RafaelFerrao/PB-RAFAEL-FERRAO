@@ -188,12 +188,14 @@ Antes de falar sobre as visualizações, irei abordar rapidamente alguns filtros
     E por fim, a nota média traz uma perspectiva qualitativa, mostrando que os filmes do estúdio são relativamente bem avaliados pelo público.
 
 2. **Principais Sucessos de Bilheteria**
+    
     ![](../Evidencias/Desafio/12.png)
     * **Gráfico de barras horizontais** mostrando os 10 filmes de terror da A24 com maior receita de bilheteria.
     * **Barras**: receita e orçamento.
     * **Insights**: Identificação dos maiores sucessos financeiros do estúdio. Também é possível que alguns filmes tiveram uma receita significativa, e grande parte dos filmes tiveram orçamentos relativamente baixos, indicando um ótimo retorno sobre o investimento.
 
 3. **Produção Anual, Popularidade e Avaliação**
+    
     ![](../Evidencias/Desafio/13.png)
     * **Gráfico Combinado de Barras Agrupadas** mostrando a quantidade de filmes lançados por ano, popularidade média e nota média.
     * **Eixo X**: ano de lançamento.
@@ -202,6 +204,7 @@ Antes de falar sobre as visualizações, irei abordar rapidamente alguns filtros
     * **Insights**: Observação das tendências na produção anual, popularidade e avaliação dos filmes ao longo do tempo. É possível observar que o estúdio **está aumentando sua produção** (apesar dos gaps em 2015 e 2020, o segundo provavelmente se deu pela pandemia de COVID-19), **os filmes estão se tornando mais populares** e como a **qualidade percebida (nota) se mantem estável**.
 
 4. **Impacto Crítica (Nota) vs. Impacto Comercial (ROI)**
+    
     ![](../Evidencias/Desafio/14.png)
     * **Gráfico de Dispersão** mostrando a relação entre a nota média dos filmes e o ROI.
     * **Eixo Y**: Avaliação.
@@ -210,6 +213,7 @@ Antes de falar sobre as visualizações, irei abordar rapidamente alguns filtros
     * **Insights**: Análise da correlação entre a qualidade percebida (nota) e o sucesso comercial (ROI). É possível observar que a maioria dos filmes que foram um fracasso comercial (ROI negativo) também receberam notas baixas, embora existam exceções. Os filmes mais lucrativos tendem a ter notas mais altas, sugerindo que a qualidade pode influenciar o sucesso financeiro. E, além disso tudo, é possível identificar alguns outliers interessantes, como filmes com notas médias que tiveram um ROI excepcionalmente alto.
 
 5. **ROI vs. Orçamento**
+    
     ![](../Evidencias/Desafio/15.png)
     * **Gráfico de Dispersão** mostrando a relação entre o orçamento dos filmes e o ROI.
     * **Eixo Y**: ROI.
@@ -217,6 +221,7 @@ Antes de falar sobre as visualizações, irei abordar rapidamente alguns filtros
     * **Insights**: Análise da relação entre o investimento inicial (orçamento) e o retorno sobre esse investimento (ROI). Logo de cara, é possível observar a abrangência de orçamentos dos filmes, que vão desde produções de baixíssimo custo até produções com orçamentos mais moderados. Não há uma correlação clara entre orçamento e ROI, indicando que filmes com orçamentos maiores não necessariamente garantem um retorno maior. Mas é possível observar que o estúdio consegue obter altos retornos financeiros mesmo trabalhando com orçamentos mais modestos, o que é um indicativo de eficiência na produção. 
 
 6. **Distribuição de Lucro por Filme**
+    
     ![](../Evidencias/Desafio/16.png)
     * **Gráfico de Cascata** mostrando a contribuição individual de cada filme para o lucro total.
     * **Eixo X**: filmes.
@@ -224,30 +229,35 @@ Antes de falar sobre as visualizações, irei abordar rapidamente alguns filtros
     * **Insights**: É possível compreender como o estúdio alcançou o seu lucro total de **$295M**. Alguns filmes contribuíram significativamente para o lucro total mas, no geral, a maioria dos filmes tem uma contribuição positiva, com alguns poucos filmes que tiveram prejuízo. Os filmes de maior sucesso claramente se destacam, mas o lucro total é definitivamente resultado do desempenho coletivo de todos os filmes. 
 
 7. **Principais Atores da A24 por Popularidade**
+    
     ![](../Evidencias/Desafio/17.png)
     * **Gráfico de Barras Horizontais** mostrando os atores principais mais populares em filmes de terror da A24. Leva em conta apenas os 5 atores principais de cada filme por meio do filtro `cast_order < 5`.
     * **Barras**: popularidade.
     * **Insights**: Identificação dos atores mais populares nos filmes de terror da A24. É possível observar algumas atrizes com nome de peso no cinema internacional, como **Sophie Thatcher** (Heretic, Maxxxine, Companion), **Anya Taylor-Joy** (The Witch, Queen's Gambit, Mad Max, The Menu...), **Jenna Ortega**, que também é destaque em diversos filmes de terror (The Babysitter: Killer Queen, Scream 2022, Wednesday...). Dessa forma, é possível perceber que, dentro do nicho de terror, a A24 consegue atrair talentos reconhecidos, o que pode contribuir para a popularidade e sucesso de seus filmes. 
 
 8. **Principais Diretores da A24 por Avaliação Média**
+    
     ![](../Evidencias/Desafio/18.png)
     * **Gráfico de Barras Horizontais** mostrando os diretores ordenados de forma decrescente pela avaliação média em filmes de terror da A24.
     * **Barras**: avaliação média.
     * **Insights**: Identificação dos diretores mais bem avaliados nos filmes de terror da A24. É possível observar diretores com uma avaliação média de seus filmes bem elevada, com alguns diretores tendo notas mais baixas. A presença desses diretores renomados sugere que a A24 está investindo em talentos criativos que trazem uma abordagem única e inovadora ao gênero, o que pode ser um fator chave para o sucesso crítico dos filmes produzidos pelo estúdio. Por outro lado, os diretores com notas mais baixas podem indicar que nem todas as escolhas criativas ressoam igualmente bem com o público ou críticos.
 
 9. **Distribuição de Gênero dos Atores Principais**
+    
     ![](../Evidencias/Desafio/19.png)
     * **Gráfico de Rosca** mostrando a distribuição dos gêneros dos atores principais (apenas o ator principal, `cast_order = 0`) em filmes de terror da A24.
     * **Segmentos**: gênero (Masculino, Feminino, Não Binário).
     * **Insights**: Análise da diversidade de gênero entre os atores principais nos filmes de terror da A24. É possível observar uma representação predominância de atrizes como protagonistas ou principais nomes dos elencos nos filmes de terror da A24. Isso pode refletir uma tendência do estúdio em destacar personagens femininas ao centro de suas narrativas de terror, o que é consistente com a presença de várias atrizes de destaque em seus filmes na visualização vista anteriormente.
 
 10. **Distribuição de Gênero de Direção e Roteiro**
+    
     ![](../Evidencias/Desafio/20.png)
     * **Gráfico de Rosca** mostrando a distribuição dos gêneros dos diretores e roteiristas em filmes de terror da A24.
     * **Segmentos**: gênero (Masculino, Feminino, Não Binário).
     * **Insights**: É possível observar que, na parte da direção e roteiro, há uma predominância de homens. Isso pode indicar que, apesar do estúdio destacar personagens femininas em seus filmes, a liderança criativa por trás das câmeras ainda é majoritariamente masculina. No entanto, a presença de mulheres e pessoas não binárias, mesmo que em menor número, sugere que há algum nível de diversidade na equipe criativa da A24.
 
 11. **A24 vs. Demais Produtoras (ROI)**
+    
     ![](../Evidencias/Desafio/21.png)
     * **Area Line Chart** (não achei alguma tradução decente) comparando o ROI médio dos filmes de terror da A24 com o ROI médio dos filmes de terror de todas as outras produtoras.
     * **Eixo X**: ano de lançamento.
@@ -256,6 +266,7 @@ Antes de falar sobre as visualizações, irei abordar rapidamente alguns filtros
     * **Insights**: Análise comparativa do desempenho financeiro da A24 em relação a outras produtoras no gênero de terror. É possível observar que, nos anos que antecederam o primeiro lançamento de terror A24, houve um aumento do ROI médio das outras produtoras, o que indica um crescimento do retorno financeiro no gênero de terror. Esse insight pode ter sido justamente a visão que motivou a A24 a investir nesse nicho. Além disso, é possível ver que a A24 acompanha a tendência do ROI das demais produtoras.
 
 12. **A24 vs. Demais Produtoras (Avaliação)**
+    
     ![](../Evidencias/Desafio/22.png)
     * **Area Line Chart** comparando a avaliação média dos filmes de terror da A24 com a avaliação média dos filmes de terror de todas as outras produtoras.
     * **Eixo X**: ano de lançamento.
@@ -264,6 +275,7 @@ Antes de falar sobre as visualizações, irei abordar rapidamente alguns filtros
     * **Insights**: Análise comparativa da qualidade percebida (nota) dos filmes de terror da A24 em relação a outras produtoras. É possível observar que, desde o início dos lançamentos de terror da A24, o estúdio consistentemente supera a avaliação média das demais produtoras. Isso sugere que a A24 tem se destacado em termos de qualidade percebida. Desta forma, podemos inferir que a A24 não apenas entrou em um mercado em crescimento, mas que rapidamente conseguiu aclamação crítica.
 
 13. **A24 vs. Demais Produtoras (Popularidade)**
+    
     ![](../Evidencias/Desafio/23.png)
     * **Area Line Chart** comparando a popularidade média dos filmes de terror da A24 com a popularidade média dos filmes de terror de todas as outras produtoras.
     * **Eixo X**: ano de lançamento.
@@ -272,6 +284,7 @@ Antes de falar sobre as visualizações, irei abordar rapidamente alguns filtros
     * **Insights**: Análise comparativa da popularidade dos filmes de terror da A24 em relação a outras produtoras. É possível observar que, desde o início dos lançamentos de terror da A24, o estúdio tem, geralmente, uma popularidade média superior à das demais produtoras. Isso sugere que os filmes da A24 atraem um público maior ou mais engajado. Além disso, é possível observar um "boom" recente na popularidade dos filmes de terror no geral, com a A24 acompanhando essa tendência.
 
 14. **A24 vs. Demais Produtoras (ROI vs. Orçamento)**
+    
     ![](../Evidencias/Desafio/24.png)
     * **Gráfico de Dispersão** comparando o orçamento dos filmes de terror da A24 com o ROI, em comparação com os filmes de terror de todas as outras produtoras.
     * **Eixo Y**: ROI.
