@@ -41,13 +41,6 @@ Atualmente, estou focado em aprimorar minhas habilidades e ganhar experiência p
   - Professor de fundamentos da computação no Colégio Municipal Pelotense, atuando pelo projeto [ExpPC](https://wp.ufpel.edu.br/pensamentocomputacional/pt/).
   - [Artigo publicado](https://sol.sbc.org.br/index.php/wei/article/view/29614) no WEI 2024, na Sociedade Brasileira de Computação (SBC).
   - Desenvolvedor e gerente de projetos na empresa júnior HUT8. Atuei com alocação de RH e acompanhamento dos projetos, além de reuniões com os clientes.
-  
-- **Gosto de:** Jogos eletrônicos com boas histórias, livros de ficção, ouvir música.
-
-<br>
-
-<img src="Assets/intro_resize.svg" width="700"/>
-
 
 ## Alguns projetos pessoais
 
